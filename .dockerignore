@@ -1,0 +1,51 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Git
+.git/
+.gitignore
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+backend/.env
+**/.env
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# SQLite database files (legacy)
+*.sqlite
+*.sqlite3
+*.db
+
+# Documentation and local artifacts not needed in the image
+docs/

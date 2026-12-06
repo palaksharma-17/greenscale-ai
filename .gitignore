@@ -79,3 +79,4 @@ __pycache__/
 .env
 backend/.env
 >>>>>>> e54240e4bb85afe94a0fe4fcfb18d282db7e586c
+database/*.db
